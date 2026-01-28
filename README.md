@@ -28,10 +28,10 @@ python app/main.py
 export DATABASE_URL="postgresql+asyncpg://user:password@localhost:5432/payment_db"  # Linux/Mac
 python -m app.main
 ```
- 
+ ____
 ### Если запускать с Докер compose:
-Установите Docker и Docker Compose
-В корне проекта выполните:
+Установите Docker и Docker Compose,
+в корне проекта выполните:
 ```powershell
 docker-compose up --build
 ```
@@ -70,7 +70,7 @@ curl -X POST http://localhost:8000/api/v1/webhook/payment \
   }'
 ```
 ##### Подпись рассчитана для secret_key = gfdmhghif38yrf9ew0jkf32.
-
+____
 ### Задание выполнено в полном объёме:
 
 + Асинхронность — через Sanic + SQLAlchemy async
